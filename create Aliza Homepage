@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FOURTH CYCLE ALIZA - Understanding Nature and Protecting All Life">
+<title>FOURTH CYCLE — ALIZA: Kalki Avataram</title>
+
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f7f2;
+  color: #20352a;
+  line-height: 1.7;
+}
+header {
+  background: #164b37;
+  color: white;
+  text-align: center;
+  padding: 55px 18px;
+}
+header h1 { font-size: 30px; margin: 0; }
+header h2 { font-size: 22px; font-weight: normal; }
+header p { font-size: 17px; }
+nav {
+  background: #246448;
+  padding: 14px 8px;
+  text-align: center;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  display: inline-block;
+}
+section {
+  max-width: 950px;
+  margin: 25px auto;
+  padding: 28px 22px;
+  background: white;
+  border-radius: 12px;
+}
+h2 { color: #176044; }
+h3 { color: #28744f; }
+.card {
+  background: #eaf4ed;
+  padding: 15px;
+  margin: 12px 0;
+  border-left: 4px solid #32865c;
+  border-radius: 6px;
+}
+footer {
+  background: #164b37;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+.tamil { color: #27634a; }
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>FOURTH CYCLE — ALIZA</h1>
+<h2>Kalki Avataram</h2>
+<p>Understanding Nature and Protecting All Life</p>
+<p class="tamil">இயற்கையைப் புரிந்துகொள்வோம். அனைத்து உயிர்களையும் பாதுகாப்போம்.</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#research">Research</a>
+<a href="#ocean">Ocean</a>
+<a href="#soil">Soil Health</a>
+<a href="#hui">HUI</a>
+</nav>
+
+<section id="about">
+<h2>About ALIZA</h2>
+<p>
+ALIZA is a conceptual research framework studying the
+relationships between humans, Earth's natural systems
+and all living organisms.
+</p>
+<p class="tamil">
+ALIZA என்பது மனிதர்கள், பூமியின் இயற்கை அமைப்புகள்
+மற்றும் அனைத்து உயிரினங்களுக்கும் இடையிலான
+தொடர்புகளை ஆராயும் கருத்தியல் ஆய்வுக் கட்டமைப்பாகும்.
+</p>
+<p>
+Our purpose is to understand nature, protect all life
+and explore balance between humans and nature.
+</p>
+</section>
+
+<section id="research">
+<h2>Research Methodology</h2>
+<div class="card">
+<h3>FACT — Established Science</h3>
+<p>Information supported by established scientific evidence.</p>
+</div>
+<div class="card">
+<h3>OBSERVATION — Direct Observation</h3>
+<p>Observations recorded with dates, locations and available data.</p>
+</div>
+<div class="card">
+<h3>HYPOTHESIS — Research Proposal</h3>
+<p>Ideas that require scientific testing and verification.</p>
+</div>
+<div class="card">
+<h3>PREDICTION — Forecast</h3>
+<p>Predictions recorded separately and checked against actual outcomes.</p>
+</div>
+</section>
+
+<section id="ocean">
+<h2>Ocean & Climate Research</h2>
+<p>Research areas include:</p>
+<ul>
+<li>Ocean Heat Content</li>
+<li>Sea Surface Temperature</li>
+<li>Thermocline and Ocean Currents</li>
+<li>Trade Winds and Monsoon</li>
+<li>El Niño and Indian Ocean Dipole</li>
+<li>Sea Level and Seafloor Pressure</li>
+<li>Sediment Pore Pressure and GEO-002</li>
+</ul>
+<h3>ALZ-OCEAN-017</h3>
+<p>Ocean Memory and Delayed Feedback Hypothesis.</p>
+<p>
+This is a research hypothesis, not an established
+scientific law or confirmed prediction.
+</p>
+</section>
+
+<section id="soil">
+<h2>Soil Health & Fertility</h2>
+<h3>மண் வளம்</h3>
+<p>
+Healthy soil supports agriculture, microorganisms,
+plants, animals and the wider ecosystem.
+</p>
+<ul>
+<li>Soil testing — மண் பரிசோதனை</li>
+<li>Organic matter — கரிமப் பொருட்கள்</li>
+<li>Soil microorganisms — மண் நுண்ணுயிரிகள்</li>
+<li>Earthworms — மண்புழுக்கள்</li>
+<li>Soil moisture — மண்ணின் ஈரப்பதம்</li>
+<li>Soil aeration — மண்ணின் காற்றோட்டம்</li>
+<li>Crop residue recycling — பயிர்க் கழிவு மறுசுழற்சி</li>
+</ul>
+<h3>Paddy — நெல் சாகுபடி</h3>
+<p>Study soil fertility, water management and biological activity.</p>
+<h3>Groundnut — நிலக்கடலை</h3>
+<p>Study soil structure, organic matter, moisture and nutrient availability.</p>
+<p>
+Agricultural practices should be evaluated using soil tests
+and local field observations.
+</p>
+</section>
+
+<section id="hui">
+<h2>HUI — Human Understanding Intelligence</h2>
+<p>
+A scientific assistant concept to help protect all life
+on Earth and explore balance between humans and nature.
+</p>
+<h3>ALIZA Cycle</h3>
+<p>
+System → Usage Method → Function →
+Environmental Response → Feedback →
+Behaviour Change → Possible New Balance
+</p>
+</section>
+
+<section>
+<h2>Our Purpose</h2>
+<p><strong>Life is one. Protect all life.</strong></p>
+<p class="tamil">உயிர் என்பது ஒன்று தான்.</p>
+<p>Progress must protect nature and preserve responsibility towards all life.</p>
+</section>
+
+<footer>
+<p>FOURTH CYCLE — ALIZA: Kalki Avataram</p>
+<p>Understanding Nature and Protecting All Life</p>
+<p>Conceptual Research Framework | 2026</p>
+</footer>
+
+</body>
+</html>
